@@ -6,10 +6,10 @@
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "https://raw.githubusercontent.com/triconstudio/doco_firmware_releases/main/tricon_doco.bin",
+        "path": "tricon_doco.bin",
         "md5": "2b758185491b1c6dba8337f0e296aa8f",
         "summary": "Support Home Assistant MQTT OTA update entity, remove Zigbee bridge test entity, and update title to Tricon Doco",
-        "release_url": "https://github.com/triconstudio/doco_firmware_releases/releases"
+        "release_url": "https://github.com/triconstudio/doco_firmware_releases"
       }
     }
   ]
