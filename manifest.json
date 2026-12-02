@@ -1,14 +1,14 @@
 {
-  "name": "ESP32 Emotion Ultra",
-  "version": "2026.10.0",
+  "name": "Tricon Doco",
+  "version": "Doco-2026.12.02.1251",
   "home_assistant_domain": "esphome",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "https://raw.githubusercontent.com/triconstudio/doco_firmware_releases/main/esp32_emotion_ultra.bin",
-        "md5": "a8cf4d7efdfe87737204e827cf6c493e",
-        "summary": "Initial release with Native UpdateEntity and Hello Doco wake word model",
+        "path": "https://raw.githubusercontent.com/triconstudio/doco_firmware_releases/main/tricon_doco.bin",
+        "md5": "2b758185491b1c6dba8337f0e296aa8f",
+        "summary": "Support Home Assistant MQTT OTA update entity, remove Zigbee bridge test entity, and update title to Tricon Doco",
         "release_url": "https://github.com/triconstudio/doco_firmware_releases/releases"
       }
     }
